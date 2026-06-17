@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced To-Do App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📋 To-Do List App</h1>
+
+    <div class="task-form">
+
+        <label>Task Title</label>
+        <input type="text" id="taskTitle" placeholder="Enter task title">
+
+        <label>Task Description</label>
+        <textarea id="taskDescription" placeholder="Enter task details"></textarea>
+
+        <label>Deadline Date</label>
+        <input type="date" id="taskDate">
+
+        <label>Deadline Time</label>
+        <input type="time" id="taskTime">
+
+        <label>Priority</label>
+        <select id="taskPriority">
+            <option value="High">High Priority</option>
+            <option value="Medium">Medium Priority</option>
+            <option value="Low">Low Priority</option>
+        </select>
+
+        <button onclick="addTask()">Add Task</button>
+
+    </div>
+
+    <div class="controls">
+
+        <label>Search Tasks</label>
+        <input type="text" id="search" placeholder="Search..." onkeyup="displayTasks()">
+
+        <button onclick="filterTasks('all')">All</button>
+        <button onclick="filterTasks('pending')">Pending</button>
+        <button onclick="filterTasks('completed')">Completed</button>
+
+    </div>
+
+    <h3 id="progress"></h3>
+
+    <div id="taskList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

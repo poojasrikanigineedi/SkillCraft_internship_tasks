@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="start-screen">
+        <h1>Quiz Application</h1>
+        <h2>Rules</h2>
+        <ul>
+            <li>Each question carries 1 mark.</li>
+            <li>No negative marking.</li>
+            <li>You cannot return to previous questions.</li>
+            <li>Each question has a time limit.</li>
+            <li>Click submit to start the quiz.</li>
+        </ul>
+        <br>
+        <input type="text" id="username" placeholder="Enter Your Name">
+        <br><br>
+        <button onclick="startQuiz()">Submit</button>
+    </div>
+    <div id="quiz-screen" style="display:none;">
+        <h2 id="welcome"></h2>
+        <p>
+            Time Left:
+            <span id="timer">15</span>
+        </p>
+        <h2 id="question"></h2>
+        <div id="options">
+            <button id="option1"></button>
+            <br><br>
+            <button id="option2"></button>
+            <br><br>
+            <button id="option3"></button>
+            <br><br>
+            <button id="option4"></button>
+        </div>
+        <br><br>
+        <button class="next" onclick="nextQuestion()">Next</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

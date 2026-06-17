@@ -1,0 +1,254 @@
+body{
+    margin: 0px;
+}
+.main-navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    background-color: darksalmon;      
+    padding: 15px 40px;            
+    font-family: Arial, sans-serif;
+    margin-bottom: 0px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+.logo {
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 2px;           
+}
+.nav-links {
+    display: flex;
+    gap: 35px;  
+}                    
+.nav-item {
+    color: #675e5e;                 
+    text-decoration: none;          
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.3s ease;    
+}
+.nav-item:hover, 
+.nav-item.active {
+    color: #ffffff;                 
+}
+.home{
+    background-color: darksalmon;
+    padding: 30px;
+    margin-top: 0px;
+}
+.welcome{
+    color: #ffffff;
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-align: center; 
+}
+.home-content{
+    color: #675e5e;                          
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.stories-container {
+  display: flex;
+  justify-content: center; 
+  gap: 25px;                    
+  max-width: 1200px;          
+  margin: 40px auto;            
+  padding: 0 50px;             
+}
+
+.story-box {
+    flex: 1;
+    min-width: 200px;
+    max-width: 200px;
+    min-height: 200px; 
+    max-height: 200px;          
+    background-color: rgba(255, 255, 255, 0.344); 
+    border: 1px solid rgba(255, 255, 255, 0.14);  
+    border-radius: 8px;          
+    padding: 20px;                
+    text-align: center;           
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.story-box:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+
+.story-box h3 {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 0;                 
+    margin-bottom: 12px;           
+    font-size: 1.3rem;
+}
+
+.story-box p {
+    font-size: 0.95rem;
+    line-height: 1.5;             
+    margin: 0;
+    color: #6d6464;                          
+    font-size: 15px;
+}
+.about{
+    background-color: rgba(206,179,170);
+    padding: 30px;
+    margin-top: 0px;
+}
+.about h1{
+    color: #ffffff;
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-align: center; 
+}
+.about p{
+    color: #675e5e;                          
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+.image-div{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.about-image{
+    padding-right: 10px;
+    padding-left: 10px;
+    height: 250px;
+    width: 400px;
+}
+
+
+.product-container {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 20px;       
+  padding: 20px;
+  justify-content: center;
+  background-color :rgb(206,179,170);
+}
+
+.collection{
+    background-color: rgb(206, 179, 170);
+    padding: 30px;
+    margin-top: 0px;
+}
+
+.collection h1{
+    color: #ffffff;
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.book-collection{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+
+.product-card {
+  width: 250px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  transition: box-shadow 0.3s;
+}
+
+.product-card:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+}
+
+.product-card img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+.product-price {
+  font-weight: bold;
+  color: #212121;
+  font-size: 1.2rem;
+}
+
+.add-to-cart {
+  background-color: darksalmon; 
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 2px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.contact h1{
+    color: #ffffff;
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-top: 0px;
+}
+
+.contact-container {
+  border-radius: 8px;
+  background-color: #f2f2f2;
+  padding: 30px;
+  max-width: 500px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+input[type=text], input[type=email], textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; 
+  margin-top: 6px;
+  margin-bottom: 16px;
+  resize: vertical; 
+}
+
+
+button {
+  background-color: darksalmon;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+}
+
+
+button:hover {
+  background-color: rgb(233, 113, 73);
+}
+
+.contact{
+    background-color: #CEB3AA;
+}

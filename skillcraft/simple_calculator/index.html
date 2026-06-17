@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple_Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="calculator">
+    <div id="calculation">
+        <input type="text" id="display">
+    </div>
+    <hr style="color: black">
+    <div id="buttons">
+        <button onclick="clearDisplay()">AC</button>
+        <button onclick="bracket()">()</button>
+        <button onclick="mod('%')">%</button>
+        <button onclick="division('/')">/</button>
+
+        <button onclick="seven('7')">7</button>
+        <button onclick="eight('8')">8</button>
+        <button onclick="nine('9')">9</button>
+        <button onclick="multiplication('*')">x</button>
+        
+        <button onclick="four('4')">4</button>
+        <button onclick="five('5')">5</button>
+        <button onclick="six('6')">6</button>
+        <button onclick="subtraction('-')">-</button>
+        
+        <button onclick="one('1')">1</button>
+        <button onclick="two('2')">2</button>
+        <button onclick="three('3')">3</button>
+        <button onclick="addition('+')">+</button>
+        
+        <button onclick="zero('0')">0</button>
+        <button onclick="decimal('.')">.</button>
+        <button onclick="removeLast()"><img  id="wrong" src="https://calculator-online.net/assets/img/delete.webp" height="20px" width="20px"></button>
+        <button onclick="calculate()">=</button>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
